@@ -3,6 +3,17 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 28/11/2026 · 0.1.6
+### pt
+- **Motor PS2 0.1.38:** prepara o port para o Linux (Steam Deck e outros, pelo Proton): o save state funciona pelo Proton (lá o estado é gravado sem compressão) e um estado salvo no Windows mostra um aviso em vez de fechar o jogo. No Windows nada muda.
+- **Linux (beta):** o port pode ser gerado no Linux com `scripts/linux/gerar.sh --iso <a sua ISO>` (as mesmas etapas do gerar.ps1; as ferramentas de compilação são baixadas na primeira vez) e roda pelo Proton com `jogar.sh`.
+### en
+- **PS2 engine 0.1.38:** gets the port ready for Linux (Steam Deck and others, through Proton): save states work through Proton (there the state is saved uncompressed) and a state saved on Windows shows a notice instead of closing the game. Nothing changes on Windows.
+- **Linux (beta):** the port can be generated on Linux with `scripts/linux/gerar.sh --iso <your ISO>` (the same steps as gerar.ps1; the build tools are downloaded the first time) and runs through Proton with `jogar.sh`.
+### es
+- **Motor PS2 0.1.38:** prepara el port para Linux (Steam Deck y otros, con Proton): el save state funciona con Proton (allí el estado se guarda sin compresión) y un estado guardado en Windows muestra un aviso en vez de cerrar el juego. En Windows no cambia nada.
+- **Linux (beta):** el port se puede generar en Linux con `scripts/linux/gerar.sh --iso <tu ISO>` (los mismos pasos que gerar.ps1; las herramientas de compilación se descargan la primera vez) y funciona con Proton mediante `jogar.sh`.
+
 ## 27/11/2026 · 0.1.5
 ### pt
 - **Save state de volta no Blade II**, corrigido: F5 salva, F8 carrega, F6/F7 trocam o espaço (no controle, segure Select e aperte RB / LB). O defeito de imagem ao carregar (texturas com blocos e lixo colorido) foi corrigido no motor PS2 0.1.37.
