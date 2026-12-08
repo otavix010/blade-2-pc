@@ -3,6 +3,14 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 08/12/2026 · 0.1.14
+### pt
+- **Aviso corrigido:** as letras trocadas no menu de pausa e no menu de controles, e os blocos no menu de escolha da fase, acontecem também no Windows, não só no Linux; os menus continuam funcionando. Só no Linux: em parte dos testes a imagem saiu com tela preta, cores chapadas ou menus quebrados, e uma vez o jogo travou no início da fase. Ainda estamos investigando; se acontecer, feche e abra o jogo de novo.
+### en
+- **Notice corrected:** the scrambled letters in the pause menu and the controls menu, and the blocks in the level select menu, also happen on Windows, not only on Linux; the menus still work. Linux only: in some test runs the picture came out with a black screen, flat colors or broken menus, and once the game froze at the start of the level. We are still investigating; if it happens, close and reopen the game.
+### es
+- **Aviso corregido:** las letras cambiadas en el menú de pausa y en el menú de controles, y los bloques en el menú de selección de nivel, también ocurren en Windows, no solo en Linux; los menús siguen funcionando. Solo en Linux: en parte de las pruebas la imagen salió con pantalla negra, colores planos o menús rotos, y una vez el juego se congeló al inicio del nivel. Todavía lo estamos investigando; si ocurre, cierra y vuelve a abrir el juego.
+
 ## 07/12/2026 · 0.1.13
 ### pt
 - **Motor PS2 0.1.42:** o motor ganha um ajuste do relógio que garante ao jogo uma parte mínima de cada quadro quando o PC não dá conta; ele corrigiu o Ghost Rider, que podia ficar parado na tela de carregamento. Neste jogo o ajuste fica desligado; nos testes (Windows e Linux), ele segue igual.
