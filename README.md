@@ -107,6 +107,7 @@ FPS de jogo, no motor 0.1.33, em resolução interna 1x (quadros que o jogo de f
 
 - Primeira versão: só a primeira fase foi testada no port.
 - Às vezes a lista do menu de controles aparece com letras trocadas.
+- **No Linux:** às vezes a imagem sai com blocos ou cores erradas, ou o texto dos menus sai embaralhado; num dos testes o jogo travou no início da fase. Acontece de forma intermitente (em parte das rodadas de teste, com os motores 0.1.41 e 0.1.42) e ainda estamos investigando. Se acontecer, feche e abra o jogo de novo.
 - Às vezes, por um quadro, o ícone da arma no canto da tela aparece duplicado sobre um retângulo rosado.
 - Sem tela larga (16:9) por enquanto.
 - Esta é a **versão americana (NTSC-U)** apenas (SLUS-20360); outras regiões e versões são recusadas pelo gerador, com o motivo.

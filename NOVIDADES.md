@@ -6,10 +6,13 @@ O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atual
 ## 07/12/2026 · 0.1.13
 ### pt
 - **Motor PS2 0.1.42:** o motor ganha um ajuste do relógio que garante ao jogo uma parte mínima de cada quadro quando o PC não dá conta; ele corrigiu o Ghost Rider, que podia ficar parado na tela de carregamento. Neste jogo o ajuste fica desligado; nos testes (Windows e Linux), ele segue igual.
+- **Linux:** às vezes a imagem sai com blocos ou cores erradas, ou o texto dos menus sai embaralhado, e num dos testes o jogo travou no início da fase. É intermitente, já acontecia antes desta versão e ainda estamos investigando; se acontecer, feche e abra o jogo de novo.
 ### en
 - **PS2 engine 0.1.42:** the engine gains a clock setting that guarantees the game a minimum share of each frame when the PC cannot keep up; it fixed Ghost Rider, which could stay stuck on the loading screen. In this game the setting stays off; in testing (Windows and Linux), it behaves the same.
+- **Linux:** sometimes the picture shows blocks or wrong colors, or menu text comes out scrambled, and in one test the game froze at the start of the level. It is intermittent, it already happened before this version and we are still investigating; if it happens, close and reopen the game.
 ### es
 - **Motor PS2 0.1.42:** el motor gana un ajuste del reloj que le garantiza al juego una parte mínima de cada cuadro cuando el PC no da abasto; corrigió Ghost Rider, que podía quedarse detenido en la pantalla de carga. En este juego el ajuste queda desactivado; en las pruebas (Windows y Linux), sigue igual.
+- **Linux:** a veces la imagen sale con bloques o colores erróneos, o el texto de los menús sale revuelto, y en una de las pruebas el juego se congeló al inicio del nivel. Es intermitente, ya ocurría antes de esta versión y todavía lo estamos investigando; si ocurre, cierra y vuelve a abrir el juego.
 
 ## 06/12/2026 · 0.1.12
 ### pt
