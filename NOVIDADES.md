@@ -7,12 +7,15 @@ O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atual
 ### pt
 - **Imagem:** o medidor de vida, a arma e a pontuação agora ficam sempre visíveis; antes sumiam ou piscavam.
 - **Menus:** o fundo aparece e os textos dos menus, da pausa e dos diálogos não saem mais com letras trocadas ou blocos.
+- **Save state:** os estados salvos nas versões anteriores não carregam nesta: crie um novo depois de atualizar. O salvamento do próprio jogo continua valendo.
 ### en
 - **Graphics:** the health gauge, weapon and score now stay visible; they used to disappear or flicker.
 - **Menus:** the background is shown, and menu, pause and dialogue text no longer has swapped letters or blocks.
+- **Save states:** states saved in earlier versions do not load in this one: create a new one after updating. The game's own saves still work.
 ### es
 - **Imagen:** el medidor de vida, el arma y la puntuación ahora se ven siempre; antes desaparecían o parpadeaban.
 - **Menús:** el fondo aparece y los textos de los menús, de la pausa y de los diálogos ya no salen con letras cambiadas ni bloques.
+- **Estados guardados:** los estados guardados en versiones anteriores no cargan en esta: crea uno nuevo después de actualizar. Las partidas guardadas del propio juego siguen sirviendo.
 
 ## 24/12/2026 · 0.1.19
 ### pt
