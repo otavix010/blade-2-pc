@@ -3,6 +3,17 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 25/12/2026 · 0.1.20
+### pt
+- **Imagem:** o medidor de vida, a arma e a pontuação agora ficam sempre visíveis; antes sumiam ou piscavam.
+- **Menus:** o fundo aparece e os textos dos menus, da pausa e dos diálogos não saem mais com letras trocadas ou blocos.
+### en
+- **Graphics:** the health gauge, weapon and score now stay visible; they used to disappear or flicker.
+- **Menus:** the background is shown, and menu, pause and dialogue text no longer has swapped letters or blocks.
+### es
+- **Imagen:** el medidor de vida, el arma y la puntuación ahora se ven siempre; antes desaparecían o parpadeaban.
+- **Menús:** el fondo aparece y los textos de los menús, de la pausa y de los diálogos ya no salen con letras cambiadas ni bloques.
+
 ## 24/12/2026 · 0.1.19
 ### pt
 - **Gerador:** quando falta o Visual Studio Build Tools ou o Windows SDK, a mensagem do gerador agora aparece em português, inglês e espanhol.
