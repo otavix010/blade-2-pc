@@ -101,7 +101,7 @@ FPS de jogo, no motor 0.1.33, em resolução interna 1x (quadros que o jogo de f
 | **PC 1** | Ryzen 7 9800X3D | RTX 5080 | 30 (o limite do jogo; primeira fase) |
 | **PC 2** | Core i5-11400F | RX 9060 XT | não medido |
 | **Notebook** | Core i5-10300H (4/8) | GTX 1650 | não medido |
-| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton (gerado do zero, jogado, save state salva e carrega); FPS ainda não medido |
+| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton (gerado do zero, jogado, save state salva e carrega): 11 a 30 no treino, com limite de 10 W |
 
 ## Problemas conhecidos
 
